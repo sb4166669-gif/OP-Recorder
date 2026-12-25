@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">OP Recorder</string>
+    <string name="notification_channel_name">Screen Recording</string>
+    <string name="notification_channel_description">Displays active recording status and a Stop button while capturing gameplay.</string>
+    <string name="notification_title_recording">Recording screen</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="overlay_brush_label">Brush overlay</string>
+</resources>
